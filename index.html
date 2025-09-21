@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мой сайт</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Arial', sans-serif;
+        background-color: #121212;
+        color: #e0e0e0;
+        text-align: center;
+    }
+
+    header {
+        background: linear-gradient(135deg, #000000, #000000); /* запасной фон */
+        background-image: url("images/shapka.png"); /* твой баннер */
+        background-size: cover;
+        background-position: center;
+        color: #000000;
+        padding: 150px 20px;
+        animation: fadeIn 1s ease;
+        border-bottom: 2px solid #000000;
+    }
+
+
+    .links {
+        margin: 40px 0;
+    }
+
+    .links a {
+        display: inline-block;
+        margin: 10px 20px;
+        padding: 12px 25px;
+        background-color: #333;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 30px;
+        transition: transform 0.3s, background-color 0.3s;
+        font-weight: bold;
+    }
+
+    .links a:hover {
+        transform: scale(1.1);
+        background-color: #2a2a2b;
+    }
+
+    .photo-sections {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        padding: 40px 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .photo-box {
+        background: #1e1e1e;
+        border-radius: 15px;
+        padding: 20px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .photo-box:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.7);
+    }
+
+    .photo-box img {
+        max-width: 100%;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: transform 0.3s;
+    }
+
+    .photo-box img:hover {
+        transform: scale(1.05);
+    }
+
+    .photo-box h3 {
+        margin: 15px 0 10px;
+        color: #ffffff;
+    }
+
+    footer {
+        background-color: #0f0f0f;
+        color: #888;
+        padding: 20px;
+        margin-top: 40px;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1></h1>
+    <p></p>
+</header>
+
+<section class="links">
+    <a href="https://t.me/anjeimain" target="_blank">Telegram</a>
+    <a href="https://www.twitch.tv/anjeimain" target="_blank">Twitch</a>
+    <a href="https://www.youtube.com/@anjeimain" target="_blank">YouTube</a>
+    <a href="https://www.instagram.com/anjeimain/" target="_blank">Instagram</a>
+    <a href="https://x.com/anjeimain" target="_blank">X</a>
+    <a href="https://hashhedge.com/?fpr=anjei" target="_blank">HashHedge</a>
+    <a href="https://bingx.com/ru-ru/partner/ANJEI" target="_blank">BingX</a>
+</section>
+
+<section class="photo-sections">
+    <div class="photo-box">
+        <a href="https://www.youtube.com/watch?v=yYZRC0xD2P0" target="_blank">
+            <img src="images/1.png" alt="Фото 1">
+        </a>
+        <h3>Как начать торговать: 5 шагов, которые действительно работают</h3>
+        <p></p>
+    </div>
+    <div class="photo-box">
+        <a href="https://www.youtube.com/watch?v=F36puZDsFuE" target="_blank">
+            <img src="images/2.png" alt="Фото 2">
+        </a>
+        <h3>Hash Hedge — мой первый месяц. Честные итоги и ошибки</h3>
+        <p></p>
+    </div>
+    <div class="photo-box">
+        <a href="https://www.youtube.com/watch?v=fxW9Ys2fHaU" target="_blank">
+            <img src="images/3.png" alt="Фото 3">
+        </a>
+        <h3>BTC, ETH, SOL, ARB, APT — кого сольют первым? Разбор без прикрас</h3>
+        <p></p>
+    </div>
+    <div class="photo-box">
+        <a href="https://www.youtube.com/watch?v=LGgKbZlSrF8" target="_blank">
+            <img src="images/4.png" alt="Фото 4">
+        </a>
+        <h3>Белорусская криптобиржа Whitebird: как реально выгодно выводить в РБ?</h3>
+        <p></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Anjei.</p>
+</footer>
+
+</body>
+</html>
